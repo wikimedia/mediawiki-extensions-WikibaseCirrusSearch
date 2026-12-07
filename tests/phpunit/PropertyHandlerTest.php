@@ -79,7 +79,8 @@ class PropertyHandlerTest extends EntityHandlerTestCase {
 	 * @return PropertyHandler
 	 */
 	protected function getHandler( ?SettingsArray $settings = null ) {
-		$this->getWikibaseRepo( $settings ); // updates services as needed
+		// Updates services as needed
+		$this->getWikibaseRepo( $settings );
 		return WikibaseRepo::getPropertyHandler();
 	}
 

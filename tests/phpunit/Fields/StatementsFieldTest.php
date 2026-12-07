@@ -183,7 +183,8 @@ class StatementsFieldTest extends MediaWikiIntegrationTestCase {
 		$lookup = $this->getPropertyTypeLookup( [
 			'P123' => 'string',
 			'P456' => 'quantity',
-			'P789' => 'boolean', // not in $formatters
+			// boolean is not in the $formatters
+			'P789' => 'boolean',
 			'P9' => 'sometype',
 		] );
 		$field = new StatementsField(

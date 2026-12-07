@@ -106,7 +106,7 @@ class StatementQuantityField extends StatementsField implements WikibaseIndexFie
 			return [];
 		}
 
-		//NOTE: needs the cirrus search wikimedia-extra plugin to be installed to work
+		// NOTE: needs the cirrus search wikimedia-extra plugin to be installed to work
 		$config = [
 			'type' => 'text',
 			'index_options' => 'freqs',

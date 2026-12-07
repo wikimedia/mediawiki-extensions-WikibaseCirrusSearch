@@ -231,7 +231,7 @@ class HasWbStatementFeature extends SimpleKeywordFeature implements FilterQueryF
 	 * @return bool
 	 */
 	private function isStatementStringValid( $statementString ) {
-		//Strip delimiters, anchors and pattern modifiers from NumericPropertyId::PATTERN
+		// Strip delimiters, anchors and pattern modifiers from NumericPropertyId::PATTERN
 		$propertyIdPattern = preg_replace(
 			'/([^\sa-zA-Z0-9\\\])(\^|\\\A)?(.*?)(\$|\\\z|\\\Z)?\\1[a-zA-Z]*/',
 			'$3',

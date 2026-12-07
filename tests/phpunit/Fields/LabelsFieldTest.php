@@ -130,7 +130,7 @@ class LabelsFieldTest extends SearchFieldTestCase {
 
 		yield 'superset of languages' => [
 			'sut' => $sut,
-			'that' => new LabelsField( [ 'en' /* no 'de' */ ], $sutStemmingSettings ),
+			'that' => new LabelsField( [ 'en' ], $sutStemmingSettings ),
 			'expected' => $sut,
 		];
 
@@ -142,7 +142,7 @@ class LabelsFieldTest extends SearchFieldTestCase {
 
 		yield 'intersecting languages' => [
 			'sut' => $sut,
-			'that' => new LabelsField( [ 'en', /* no 'de' */ 'pt' ], $sutStemmingSettings ),
+			'that' => new LabelsField( [ 'en', 'pt' ], $sutStemmingSettings ),
 			'expected' => new LabelsField( [ 'en', 'de', 'pt' ], $sutStemmingSettings ),
 		];
 

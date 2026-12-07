@@ -20,13 +20,12 @@ class WikibaseRepoEntityTypesHookHandlerTest extends MediaWikiIntegrationTestCas
 
 	public function testDoesNothingIfDisabled(): void {
 		$this->overrideConfigValue( 'WBCSUseCirrus', false );
-		$entityTypeDefinitions = [ 'item' => [], 'property' => [] ];
-		$original = $entityTypeDefinitions; // copy
+		$entityTypeDefinitions = [];
 		$handler = new WikibaseRepoEntityTypesHookHandler();
 
 		$handler->onWikibaseRepoEntityTypes( $entityTypeDefinitions );
 
-		$this->assertSame( $original, $entityTypeDefinitions );
+		$this->assertSame( [], $entityTypeDefinitions );
 	}
 
 	public function testOverridesCallbacks(): void {

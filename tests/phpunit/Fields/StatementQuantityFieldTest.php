@@ -35,7 +35,8 @@ class StatementQuantityFieldTest extends MediaWikiIntegrationTestCase {
 	public static function statementsProvider() {
 		return [
 			'not a StatementListProvider' => [
-				null, // mock EntityDocument
+				// Mock EntityDocument
+				null,
 				[]
 			],
 			'entity with no statements' => [

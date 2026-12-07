@@ -147,7 +147,7 @@ class DescriptionFieldTest extends SearchFieldTestCase {
 
 		yield 'superset of languages' => [
 			'sut' => $sut,
-			'that' => new DescriptionsField( [ 'en' /* no 'de' */ ], $sutStemmingSettings ),
+			'that' => new DescriptionsField( [ 'en' ], $sutStemmingSettings ),
 			'expected' => $sut,
 		];
 
@@ -159,7 +159,7 @@ class DescriptionFieldTest extends SearchFieldTestCase {
 
 		yield 'intersecting languages' => [
 			'sut' => $sut,
-			'that' => new DescriptionsField( [ 'en', /* no 'de' */ 'pt' ], $sutStemmingSettings ),
+			'that' => new DescriptionsField( [ 'en', 'pt' ], $sutStemmingSettings ),
 			'expected' => new DescriptionsField( [ 'en', 'de', 'pt' ], $sutStemmingSettings ),
 		];
 

@@ -210,7 +210,9 @@ class SearchEntitiesIntegrationTest extends ApiTestCase {
 			->willReturn( [ 'phpunit_lang' ] );
 
 		$factory = $this->createMock( LanguageFallbackChainFactory::class );
-		$factory->method( $this->logicalOr( 'newFromLanguage', 'newFromLanguageCode' ) )
+		$factory->method( 'newFromLanguage' )
+			->willReturn( $fallbackChain );
+		$factory->method( 'newFromLanguageCode' )
 			->willReturn( $fallbackChain );
 
 		return $factory;

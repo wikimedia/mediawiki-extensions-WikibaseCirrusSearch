@@ -3,9 +3,26 @@
 		"authors": [
 			"Candalua",
 			"Fierodelveneto",
-			"Macofe"
+			"Macofe",
+			"Vajotwo"
 		]
 	},
+	"wikibasecirrus-desc": "Estension Wikibase par doparar łe funsionałità de CirrusSearch",
+	"wikibasecirrus-keywordfeature-unknown-language-code": "Ła paroła ciave $1 ła contien un còdeze de łéngua sconosesto: $2",
+	"wikibasecirrus-keywordfeature-too-many-language-codes": "A ła paroła ciave $1 ghe xe stà fornìi masa còdezi de łéngua. Serca in $2 de łe $3 {{PLURAL:$3|łéngua fornìa|łéngue fornìe}}",
+	"wikibasecirrus-inlabel-no-query-provided": "A ła paroła ciave inlabel ghe xe stà fornìa na stringa de reserca voda",
+	"wikibasecirrus-rescore-profile-prefix": "Profiło predefinìo de recałcoło dei punteji par ła reserca co conpletamento",
+	"wikibasecirrus-rescore-profile-prefix-boost": "Profiło de recałcoło dei punteji par ła reserca co conpletamento e aumento dei punteji in baze a łe dichiarasion",
+	"wikibasecirrus-rescore-profile-fulltext": "Profiło predefinìo de recałcoło dei punteji par ła reserca inte el testo conpleto",
+	"wikibasecirrus-rescore-profile-fulltext-phrase": "Profiło de recałcoło dei punteji par ła reserca inte el testo conpleto co puntejo de łe fraze",
+	"wikibasecirrus-rescore-profile-in-label": "Profiło predefinìo de recałcoło dei punteji par ła reserca sénplise de entità par eticheta",
+	"wikibasecirrus-search-bad-entity-type": "Tipo de entità mìa vàłido: $1",
+	"wikibasecirrus-search-bad-profile-name": "Nome de profiło de reserca mìa vàłido: $1",
+	"wikibasecirrus-haswbstatement-feature-no-valid-statements": "Ła paroła ciave haswbstatement no ła contien dichiarasion vàłide",
+	"wikibasecirrus-haslicense-feature-no-valid-arguments": "Ła paroła ciave haslicense no ła contien argomenti vàłidi",
+	"wikibasecirrus-wbstatementquantity-feature-no-valid-statements": "Ła paroła ciave wbstatementquantity no ła contien dichiarasion vàłide",
+	"special-entitieswithoutdescription": "Entità sensa descrision",
+	"wikibasecirrus-entitieswithoutdescription-legend": "Otien l’elenco de łe entità sensa descrision",
 	"special-entitieswithoutlabel": "Entità sensa targheta",
 	"wikibasecirrus-entitieswithoutlabel-legend": "Recuperar la lista de le entità sensa eticheta",
 	"wikibasecirrus-entitieswithoutlabel-label-language": "Còdese lengoa:",

@@ -1,0 +1,30 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"wikibasecirrus-desc": "CirrusSearch فعالیت ورتݨ کیتے Wikibase ایکسٹینشن",
+	"wikibasecirrus-keywordfeature-unknown-language-code": "$1 کلیدی لفظ وچ نامعلوم زبان کوڈ ہے: $2",
+	"wikibasecirrus-keywordfeature-too-many-language-codes": "$1 کلیدی لفظ ٻہوں زیادہ زبان کوڈ ݙتے۔\nݙتیاں ڳئیاں $3 {{PLURAL:$3|زبان|زباناں}} وچوں $2 ڳولیندا پیا ہے",
+	"wikibasecirrus-inlabel-no-query-provided": "inlabel کلیدی لفظ کوں خالی ڳول سٹرنگ ݙتی ڳئی",
+	"wikibasecirrus-rescore-profile-prefix": "تکمیل ڳول کیتے ڈیفالٹ rescore پروفائل",
+	"wikibasecirrus-rescore-profile-prefix-boost": "بیان وادھا نال تکمیل ڳول کیتے rescore پروفائل",
+	"wikibasecirrus-rescore-profile-fulltext": "مکمل متن ڳول کیتے ڈیفالٹ rescore پروفائل",
+	"wikibasecirrus-rescore-profile-fulltext-phrase": "فقرہ سکورنگ نال مکمل متن ڳول کیتے rescore پروفائل",
+	"wikibasecirrus-rescore-profile-in-label": "لیبل نال سادہ ہستی ڳول کیتے ڈیفالٹ rescore پروفائل",
+	"wikibasecirrus-search-bad-entity-type": "غلط ہستی قسم: $1",
+	"wikibasecirrus-search-bad-profile-name": "غلط ڳول پروفائل ناں: $1",
+	"wikibasecirrus-haswbstatement-feature-no-valid-statements": "haswbstatement کلیدی لفظ وچ کوئی درست بیان نئیں",
+	"wikibasecirrus-haslicense-feature-no-valid-arguments": "haslicense کلیدی لفظ وچ کوئی درست دلیل نئیں",
+	"wikibasecirrus-wbstatementquantity-feature-no-valid-statements": "wbstatementquantity کلیدی لفظ وچ کوئی درست بیان نئیں",
+	"special-entitieswithoutdescription": "بغیر وضاحت اکائیاں",
+	"wikibasecirrus-entitieswithoutdescription-legend": "بغیر وضاحت اکائیاں دی فہرست گھنو",
+	"special-entitieswithoutlabel": "بغیر لیبل اکائیاں",
+	"wikibasecirrus-entitieswithoutlabel-legend": "بغیر لیبل اکائیاں دی فہرست گھنو",
+	"wikibasecirrus-entitieswithoutlabel-label-language": "زبان کوڈ:",
+	"wikibasecirrus-entitieswithoutlabel-label-type": "قسم:",
+	"wikibasecirrus-entitieswithoutlabel-submit": "ڳولو",
+	"wikibasecirrus-entitieswithoutlabel-invalid-language": "\"$1\" درست زبان کوڈ کائنی۔",
+	"wikibasecirrus-entitieswithoutlabel-invalid-type": "\"$1\" درست اکائی قسم کائنی۔"
+}
